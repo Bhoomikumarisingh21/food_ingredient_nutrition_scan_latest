@@ -7,6 +7,6 @@ import 'state/session.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await dotenv.load(fileName: ".env");
-  await Session.instance.load(); // Fix 5b: restore saved display name before app renders
+  await Session.instance.load();
   runApp(const App());
 }
